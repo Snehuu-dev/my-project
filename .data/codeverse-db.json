@@ -1,0 +1,79 @@
+{
+  "users": {
+    "usr_demo_explorer": {
+      "id": "usr_demo_explorer",
+      "name": "Alex Rivera",
+      "email": "explorer@codeverse.dev",
+      "passwordHash": "e6468bf2f0ed2fb514c4a766aad35714:b29b58de331a05f4b36da14043da4bd54e5daeed45ca1f870bff4feb8c7490c40a56900f7b525b83fce7fbdacf7821f84dcb1b65158bfc6d586d81e2d4d30920",
+      "avatar": "/src/assets/images/mentor_nova_avatar_1795507648158.jpg",
+      "bio": "Exploring the digital universe one commit at a time.",
+      "skillLevel": "Absolute Beginner",
+      "xp": 260,
+      "coins": 95,
+      "streakDays": 1,
+      "lastActiveDate": "2026-12-02",
+      "completedLessons": [
+        "html-101"
+      ],
+      "completedQuizzes": [
+        "html-101"
+      ],
+      "completedChallenges": [],
+      "defeatedBosses": [],
+      "unlockedBadges": [
+        "badge-first-spark",
+        "badge-streak-keeper"
+      ],
+      "dailyQuests": [
+        {
+          "id": "quest-lesson",
+          "title": "Daily Explorer",
+          "description": "Complete 1 lesson in any coding world",
+          "target": 1,
+          "progress": 0,
+          "xpReward": 100,
+          "coinReward": 35,
+          "claimed": false,
+          "type": "lessons"
+        },
+        {
+          "id": "quest-challenge",
+          "title": "Code Forger",
+          "description": "Pass 1 coding challenge or story boss",
+          "target": 1,
+          "progress": 0,
+          "xpReward": 140,
+          "coinReward": 50,
+          "claimed": false,
+          "type": "challenges"
+        },
+        {
+          "id": "quest-mentor",
+          "title": "Ask Sriper",
+          "description": "Consult Sriper, your AI Coding Helper, once today",
+          "target": 1,
+          "progress": 0,
+          "xpReward": 80,
+          "coinReward": 25,
+          "claimed": false,
+          "type": "mentor"
+        }
+      ],
+      "createdAt": "2026-11-27T14:20:45.238Z",
+      "trialStartedAt": "2026-11-27T14:20:45.238Z",
+      "trialEndsAt": "2026-11-30T14:20:45.238Z",
+      "subscriptionPlan": "free_trial",
+      "subscriptionStatus": "expired",
+      "nextBillingDate": null,
+      "cancelAtPeriodEnd": false,
+      "billing": null,
+      "preferences": {
+        "editorFontSize": 14,
+        "tabSize": 2,
+        "autoRunPreview": true,
+        "adaptiveHints": true,
+        "soundEffects": false
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "CodeVerse",
+  "description": "An interactive dark-futuristic coding adventure platform that teaches programming from absolute beginner to full-stack developer through story worlds, live coding playgrounds, gamified quests, and an AI coding mentor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
